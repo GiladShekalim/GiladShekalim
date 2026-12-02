@@ -500,16 +500,18 @@
     <script src="https://unpkg.com/scrollreveal"></script>
     <script>
         const sr = ScrollReveal({
-            origin: 'top',
-            distance: '60px',
-            duration: 2500,
-            delay: 400,
-            reset: true
+            origin: 'bottom',
+            distance: '16px',
+            duration: 450,
+            delay: 0,
+            easing: 'ease-out',
+            viewFactor: 0.05,
+            reset: false
         });
 
         sr.reveal(`.home__content, .home__img-box, .section__title`);
-        sr.reveal(`.glass-card`, {delay: 600, origin: 'bottom'});
-        sr.reveal(`.timeline__item`, {interval: 100});
+        sr.reveal(`.glass-card`);
+        sr.reveal(`.timeline__item`, {interval: 60});
     </script>
 </body>
 </html>
